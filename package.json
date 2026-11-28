@@ -16,6 +16,7 @@
     "@elurjs/core": "^4.0.5",
     "@elurjs/kit": "^2.6.1",
     "@elurjs/vite-plugin-elur": "^2.2.1",
+    "elur3": "npm:@elurjs/core@3.6.2",
     "marked": "^18.0.12",
     "sharp": "^0.35.4",
     "shiki": "^4.4.3",
