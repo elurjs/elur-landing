@@ -12,6 +12,7 @@ export async function getInlineCss(): Promise<string> {
     "components.css",
     "home.css",
     "prose.css",
+    "devfest.css",
   ];
 
   const parts: string[] = [];
